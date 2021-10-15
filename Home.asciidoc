@@ -1,10 +1,13 @@
-#include<bits/stdc++.h
+#include<bits/stdc++.h>
 using namespace std;
-int main()
-{
+int main(){
         int a;
 		cin>>a
-		bload a
-        cont<输入正方形边长:< 
+		float a;
+		float S;
+        cout<<"输入正方形边长："<<a<<endl;
+        cin>>a;
+        S=a*a
+        
 }
    
